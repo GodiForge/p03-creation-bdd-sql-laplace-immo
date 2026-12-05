@@ -1,0 +1,20 @@
+﻿id_region,nom_groupe_region,nom_region
+00,DROM-COM,Collectivités d'outre-mer
+01,DROM-COM,Guadeloupe
+02,DROM-COM,Martinique
+03,DROM-COM,Guyane
+04,DROM-COM,La Réunion
+06,DROM-COM,Mayotte
+11,Ile-de-France,Ile-de-France
+24,Province,Centre-Val de Loire
+27,Province,Bourgogne-Franche-Comté
+28,Province,Normandie
+32,Province,Hauts-de-France
+44,Province,Grand Est
+52,Province,Pays de la Loire
+53,Province,Bretagne
+75,Province,Nouvelle-Aquitaine
+76,Province,Occitanie
+84,Province,Auvergne-Rhône-Alpes
+93,Province,Provence-Alpes-Côte d'Azur
+94,Province,Corse
